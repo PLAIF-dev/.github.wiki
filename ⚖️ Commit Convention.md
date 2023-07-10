@@ -1,6 +1,8 @@
 # Git Commit Convention
 
-커밋 메시지를 다음과 같은 형태에 맞춰서 작성합니다.
+## TLDR
+
+커밋 메시지를 다음 형태로 작성합니다.
 
 ```markdown
 타입: 주제 // `제목`
@@ -10,7 +12,7 @@
 꼬리말 // `꼬리말(생략 가능)`
 ```
 
-예시
+예시 1
 
 ```markdown
 Fix: 화면 Crop 선택 영역 버그 수정
@@ -21,9 +23,15 @@ PanAreaToPixelConverter 를 적용하기 위해 Widget Tree 에 추가
 Resolves: #12
 ```
 
+예시 2
+
+```markdown
+Refactor: method를 class 단위로 응집화
+```
+
 ## 규칙 세부사항
 
-### 📔 1. 제목(title)
+### 1. 📔 제목(title)
 
 해당 커밋에 해당하는 `Type` 과 `Subject` 를
 
@@ -74,7 +82,7 @@ Resolves: #12
 
 1. 유형: #이슈 번호의 형식으로 작성
 2. 이슈 트래커 ID를 작성
-3. 여러 개의 이슈 번호는 ,로 구분
+3. 여러 개의 이슈 번호는 `,` 로 구분
 
 이슈 트래커 유형은 아래와 같다
 
