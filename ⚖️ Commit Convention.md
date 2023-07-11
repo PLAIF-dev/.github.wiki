@@ -56,6 +56,7 @@ Refactor: method를 class 단위로 응집화
 | Init:     | 프로젝트 초기 생성                                                                |
 | Rename:   | 파일 혹은 폴더명 수정하거나 옮기는 경우                                           |
 | Remove:   | 파일을 삭제하는 작업만 수행하는 경우                                              |
+| Docs:     | 문서 작업을 하는 경우                                                             |
 
 #### 2) 🐭 주제(Subject)
 
